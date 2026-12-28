@@ -1,5 +1,5 @@
 baseURL = 'https://awatts.us/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Andrew Watts'
 theme = 'ananke'
 
@@ -14,39 +14,34 @@ theme = 'ananke'
 [params.ananke.social.follow]
   new_window_icon = false
   networks = [
-    #"mastodon",
+    "mastodon",
     "bluesky",
     "threads",
     "github",
     "rss"
   ]
 
-[parms.ananke.social.mastodon]
-username = "@awatts"
-profile = "https://universeodon.com/%s"
-profilelink = "https://universeodon.com/@awatts"
+[params.ananke.social.mastodon]
+  profilelink = "https://universeodon.com/@awatts"
 
 [params.ananke.social.bluesky]
-username = "awatts"
-profilelink = "https://bsky.app/profile/awatts.bsky.social"
+  profilelink = "https://bsky.app/profile/awatts.bsky.social"
 
 [params.ananke.social.threads]
-username = "@andrewlwatts"
-profilelink = "https://www.threads.net/@andrewlwatts"
+  username = "@andrewlwatts"
 
 [params.ananke.social.github]
-username = "awatts"
-profilelink = "https://github.com/awatts"
+  username = "awatts"
 
 [params.ananke.social.rss]
-profilelink = "/index.xml"
+  profilelink = "/index.xml"
 
-[[ananke.social.networks]]
-slug = "threads"
-label = "Threads"
-icon = "threads"
-profile = "https://www.threads.net/%s"
-link = "https://www.threads.net/"
-color = "black"
-[ananke.social.networks.particles]
-text = "permalink"
+[params.ananke.social.networks.threads]
+  slug = "threads"
+  label = "Threads"
+  icon = "threads"
+  profile = "https://www.threads.com/%s"
+  link = "https://www.threads.com/"
+  color = "black"
+# [ananke.social.networks.particles]
+# text = "permalink"
